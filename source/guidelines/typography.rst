@@ -24,6 +24,9 @@ Standard Font Styles
 
 GNOME has a set of standard font styles which are recommended for use in apps. These can be found in the `Typography <https://flathub.org/apps/details/org.gnome.design.Typography>`_ app, which displays the styles and allows copying the name of the corresponding CSS style classes.
 
+.. Custom text role used to apply inline CSS
+.. role:: unreplaced
+
 .. list-table::
   :widths: 15 15 70
   :header-rows: 1
@@ -67,7 +70,7 @@ Unicode provides a wide variety of characters which, when used correctly, can dr
     - “quote”
     - U+201C Left double quotation mark, U+201D Right double quotation mark
   * - Multiplication
-    - 1024x768
+    - 1024\ :unreplaced:`x`\ 768
     - 1024×768
     - U+00D7 Multiplication sign
   * - Ellipsis

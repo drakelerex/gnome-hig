@@ -111,7 +111,10 @@ html_logo = "img/logo.svg"
 html_title = 'GNOME Human Interface Guidelines'
 
 # add custom files that are stored in _static
-html_css_files = ['gnome.css']
+html_css_files = [
+    'gnome.css',
+    'typography.css',
+]
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
